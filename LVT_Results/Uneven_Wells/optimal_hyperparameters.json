@@ -1,0 +1,38 @@
+{
+  "function": "Uneven Wells",
+  "CEM": {
+    "n_samples": 150,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": 1.0345753448680454e-14,
+    "success_rate": 1.0
+  },
+  "CMA-ES": {
+    "sigma0": 0.5,
+    "n_iter": 15,
+    "mean_final_cost": 6.76008414832215e-05,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 0.20424352981675026,
+    "success_rate": 0.4
+  },
+  "Adam": {
+    "lr": 0.1,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 8.948363213933603e-07,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 0.1,
+    "sigma": 0.5,
+    "n_iter": 30,
+    "mean_final_cost": 0.0004093233519870742,
+    "success_rate": 1.0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "function": "Funnel",
+  "CEM": {
+    "n_samples": 150,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": -3.3349180007673715,
+    "success_rate": 0.0
+  },
+  "CMA-ES": {
+    "sigma0": 0.5,
+    "n_iter": 15,
+    "mean_final_cost": -10.055579695568841,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -4.030278671239195,
+    "success_rate": 0.2
+  },
+  "Adam": {
+    "lr": 0.1,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -10.055518089680621,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 1.0,
+    "sigma": 0.5,
+    "n_iter": 30,
+    "mean_final_cost": -10.015938456074792,
+    "success_rate": 1.0
+  }
+}

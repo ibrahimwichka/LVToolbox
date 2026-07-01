@@ -1,0 +1,38 @@
+{
+  "function": "Easom",
+  "CEM": {
+    "n_samples": 150,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": -0.999999999999973,
+    "success_rate": 1.0
+  },
+  "CMA-ES": {
+    "sigma0": 1.33,
+    "n_iter": 15,
+    "mean_final_cost": -0.9998947245634285,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -0.32893474471302,
+    "success_rate": 0.0
+  },
+  "Adam": {
+    "lr": 0.05,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -0.9999933110397136,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 0.1,
+    "sigma": 1.0,
+    "n_iter": 30,
+    "mean_final_cost": -0.9974335838976754,
+    "success_rate": 1.0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "function": "Rosenbrock",
+  "CEM": {
+    "n_samples": 80,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": 0.09683694889630914,
+    "success_rate": 0.6
+  },
+  "CMA-ES": {
+    "sigma0": 0.5,
+    "n_iter": 15,
+    "mean_final_cost": 0.0002485541839205643,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.0001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 0.02026941258289375,
+    "success_rate": 1.0
+  },
+  "Adam": {
+    "lr": 0.1,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 0.026860848414017806,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 1.0,
+    "sigma": 0.5,
+    "n_iter": 20,
+    "mean_final_cost": 0.00728301331745195,
+    "success_rate": 1.0
+  }
+}

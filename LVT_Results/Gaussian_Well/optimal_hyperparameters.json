@@ -1,0 +1,38 @@
+{
+  "function": "Gaussian Well",
+  "CEM": {
+    "n_samples": 150,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": -0.9999999999996007,
+    "success_rate": 1.0
+  },
+  "CMA-ES": {
+    "sigma0": 1.33,
+    "n_iter": 15,
+    "mean_final_cost": -0.9999999991931647,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -0.21535501744456775,
+    "success_rate": 0.2
+  },
+  "Adam": {
+    "lr": 0.1,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": -0.9999746300428137,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 0.1,
+    "sigma": 0.5,
+    "n_iter": 30,
+    "mean_final_cost": -0.9920073859878749,
+    "success_rate": 1.0
+  }
+}

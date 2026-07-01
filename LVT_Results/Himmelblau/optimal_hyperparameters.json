@@ -1,0 +1,38 @@
+{
+  "function": "Himmelblau",
+  "CEM": {
+    "n_samples": 150,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": 4.969133420787239e-13,
+    "success_rate": 1.0
+  },
+  "CMA-ES": {
+    "sigma0": 2.67,
+    "n_iter": 15,
+    "mean_final_cost": 0.0027905380293154814,
+    "success_rate": 1.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 3.4647124630185446e-05,
+    "success_rate": 1.0
+  },
+  "Adam": {
+    "lr": 0.05,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 1.924743187852894e-05,
+    "success_rate": 1.0
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 1.0,
+    "sigma": 0.5,
+    "n_iter": 30,
+    "mean_final_cost": 0.009331669918425779,
+    "success_rate": 1.0
+  }
+}

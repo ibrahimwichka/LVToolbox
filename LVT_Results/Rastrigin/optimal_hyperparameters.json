@@ -1,0 +1,38 @@
+{
+  "function": "Rastrigin",
+  "CEM": {
+    "n_samples": 80,
+    "elite_frac": 0.1,
+    "n_iter": 15,
+    "mean_final_cost": 0.0008056285885910342,
+    "success_rate": 0.0
+  },
+  "CMA-ES": {
+    "sigma0": 0.5,
+    "n_iter": 15,
+    "mean_final_cost": 4.410830985790426e-06,
+    "success_rate": 0.0
+  },
+  "Gradient Descent": {
+    "lr": 0.001,
+    "n_iter": 60,
+    "n_restarts": 20,
+    "mean_final_cost": 1.193951859864372,
+    "success_rate": 0.2
+  },
+  "Adam": {
+    "lr": 0.1,
+    "n_iter": 100,
+    "n_restarts": 20,
+    "mean_final_cost": 1.1940115278156846,
+    "success_rate": 0.2
+  },
+  "MPPI": {
+    "n_samples": 400,
+    "temperature": 0.1,
+    "sigma": 0.5,
+    "n_iter": 30,
+    "mean_final_cost": 0.054862487276691144,
+    "success_rate": 0.8
+  }
+}
